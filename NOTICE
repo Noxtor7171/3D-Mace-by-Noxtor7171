@@ -1,0 +1,16 @@
+3D Mace! — Fixed Edition
+========================
+
+Derived from 3D Mace! by NS986,
+https://modrinth.com/resourcepack/3d-mace (MIT licence).
+
+Substantive changes in this fork:
+
+  * fixed four faces in models/item/mace.json that used #missing and rendered
+    as a purple-and-black icon on modern Minecraft versions;
+  * raised pack_format to 97 with min_format 46 for 26.3 / 26.4 support;
+  * removed the stray desktop.ini from the original archive;
+  * own project description and attribution.
+
+The 3D mace model, its textures and the original artwork remain the work of
+NS986. The original author does not endorse or sponsor this fork.
