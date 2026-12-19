@@ -1,5 +1,6 @@
-# 3D Mace! — Fixed Edition
-<img align="right" src="https://raw.githubusercontent.com/Noxtor7171/3D-Mace-by-Noxtor7171/main/logo.png" alt="3D Mace! Fixed Edition" title="3D Mace! Fixed Edition" height="72" />
+<img src="https://raw.githubusercontent.com/Noxtor7171/3D-Mace-by-Noxtor7171/main/logo.png" alt="3D Mace by Noxtor7171" width="100%" />
+
+# 3D Mace by Noxtor7171
 
 > **Unofficial fork.** Based on
 > [3D Mace!](https://modrinth.com/resourcepack/3d-mace) by NS986
